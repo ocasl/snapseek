@@ -1,0 +1,14 @@
+pillow
+numpy
+scipy
+torch
+torchvision
+open_clip_torch
+timm
+faiss-cpu
+PySide6
+huggingface_hub
+transformers
+safetensors
+tokenizers
+pyyaml
